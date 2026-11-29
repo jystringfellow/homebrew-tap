@@ -5,21 +5,21 @@ class Kapellmeister < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.10/km_v0.0.1-rc.10_darwin_arm64.tar.gz"
-      sha256 "659b506903c919cd6c92fc6c0f0cc9d8e35ab8303ce026767c7f3055c979b80f"
+      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.11/km_v0.0.1-rc.11_darwin_arm64.tar.gz"
+      sha256 "9e584cafeb287fc9bb860a4cd66039b2dae7f0d51c148701d073f1b8486ecc52"
     else
-      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.10/km_v0.0.1-rc.10_darwin_amd64.tar.gz"
-      sha256 "261c2ed2d956702694dc32d79f71da2f9b430df3554dc41cec2a2ea2c15f1efb"
+      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.11/km_v0.0.1-rc.11_darwin_amd64.tar.gz"
+      sha256 "d0f101aa1c431f747b47fc9668542e27021acd91f8c6bb047b205831b9adb227"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.10/km_v0.0.1-rc.10_linux_arm64.tar.gz"
-      sha256 "00e42acc90f38174aef8d49bab986a849fba56ea6e5bacf8c995cfa909d5965d"
+      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.11/km_v0.0.1-rc.11_linux_arm64.tar.gz"
+      sha256 "0069685c4cdae9a79b63058ab1c73623a70566d97b3f10dc1ea66243f06274b4"
     else
-      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.10/km_v0.0.1-rc.10_linux_amd64.tar.gz"
-      sha256 "57404d10c6a43b9e972f66d1e1167945376ef4b60d8888bd798e36d8c9804215"
+      url "https://github.com/jystringfellow/kapellmeister/releases/download/v0.0.1-rc.11/km_v0.0.1-rc.11_linux_amd64.tar.gz"
+      sha256 "0db21a26a01957948c2fbf40044181c547e4c7a1361f8fe669d5fc0a8f9fd756"
     end
   end
 
