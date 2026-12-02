@@ -5,21 +5,21 @@ class ScoringStage < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.10/stage_v0.0.1-rc.10_darwin_arm64.tar.gz"
-      sha256 "643e76352ca41b9dbec543376e4e203acf9b483bf9d9e603878f6095b5db65d4"
+      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.11/stage_v0.0.1-rc.11_darwin_arm64.tar.gz"
+      sha256 "a86fb7bd18f1eeb319ab1b8d510778385b6346613b0c7bf2938a90686be7cd59"
     else
-      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.10/stage_v0.0.1-rc.10_darwin_amd64.tar.gz"
-      sha256 "4647265f546e325a8e9b2a3c838d0de39d5835d85dcadedaa7e10f6a27a668b1"
+      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.11/stage_v0.0.1-rc.11_darwin_amd64.tar.gz"
+      sha256 "f405d8540e8478db65ad92542d2cd3ecab33bc576adeb66c69569b41cb7edc10"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.10/stage_v0.0.1-rc.10_linux_arm64.tar.gz"
-      sha256 "e243efe9f352d4fcd8ed90358c64fb91d4127133257004127d48c53a7815444d"
+      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.11/stage_v0.0.1-rc.11_linux_arm64.tar.gz"
+      sha256 "23f9847244e2a4a5e95211ece4e52b409ad950ee5aa9f65a19f240f70a7dad4e"
     else
-      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.10/stage_v0.0.1-rc.10_linux_amd64.tar.gz"
-      sha256 "54529dd0a8624e309e414b5f51670369d7cb30367515016c26a5311e5c564412"
+      url "https://github.com/jystringfellow/scoring-stage/releases/download/v0.0.1-rc.11/stage_v0.0.1-rc.11_linux_amd64.tar.gz"
+      sha256 "a05357dd7e2ab77f80b9c0c5ad8726f465e3b19132544c9eda71198fb8d70a12"
     end
   end
 
