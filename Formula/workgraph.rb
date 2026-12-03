@@ -4,21 +4,21 @@ class Workgraph < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/workgraph/releases/download/v0.7.2/workgraph_0.7.2_darwin_arm64.tar.gz"
-      sha256 "3d02b009d7d2f6b7dbb710a7facd1f6d95aa585d1b9fd23fa1e06f48c626b5d3"
+      url "https://github.com/jystringfellow/workgraph/releases/download/v0.8.0/workgraph_0.8.0_darwin_arm64.tar.gz"
+      sha256 "d36b82341df7e40e701b81871031b15c682358561e420879c43a00320589d0a7"
     else
-      url "https://github.com/jystringfellow/workgraph/releases/download/v0.7.2/workgraph_0.7.2_darwin_amd64.tar.gz"
-      sha256 "e743a3e8294620ee5dbba235e873254c13b026211a79100ecd09868621e74ec3"
+      url "https://github.com/jystringfellow/workgraph/releases/download/v0.8.0/workgraph_0.8.0_darwin_amd64.tar.gz"
+      sha256 "32e39f298daf9cbb5ec6fc101dd1c6f2294654b16be6488603940f0d54b1ba4e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jystringfellow/workgraph/releases/download/v0.7.2/workgraph_0.7.2_linux_arm64.tar.gz"
-      sha256 "08fbe973b208b31cca9a4ff384b13a12732d52a8b5e41a68ba40f2cb2b2ef67d"
+      url "https://github.com/jystringfellow/workgraph/releases/download/v0.8.0/workgraph_0.8.0_linux_arm64.tar.gz"
+      sha256 "c3bf87fb5e15d48ac5efca3cdee08c4af90607a09f10a417c6c613511cdb9ee5"
     else
-      url "https://github.com/jystringfellow/workgraph/releases/download/v0.7.2/workgraph_0.7.2_linux_amd64.tar.gz"
-      sha256 "4abd0bb083a9b6fbe94f1699a6fad956c8afef51da4ae6803d29aa4974a71099"
+      url "https://github.com/jystringfellow/workgraph/releases/download/v0.8.0/workgraph_0.8.0_linux_amd64.tar.gz"
+      sha256 "656e8626c3e98b1d3a3f6bd749e9dc3397485a65b817ac3a2f5c1fd1527a94ea"
     end
   end
 
